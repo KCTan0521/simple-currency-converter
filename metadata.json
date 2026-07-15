@@ -1,0 +1,6 @@
+{
+  "name": "Simple Currency Converter",
+  "description": "A clean and intuitive currency converter styled with Google Material Design 3, showing live exchange rates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
